@@ -1,0 +1,12 @@
+{
+  "name": "drivelog-lens",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CAN 로그와 DMS 경고 이벤트를 브라우저에서 분석하는 정적 웹앱",
+  "scripts": {
+    "test": "node --test tests/analyzer.test.mjs",
+    "samples": "python3 tools/make_samples.py",
+    "start": "python3 -m http.server 8000"
+  }
+}

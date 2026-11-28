@@ -1,0 +1,7 @@
+# 합성 샘플 데이터 (실제 운전자 데이터 아님) - tools/make_samples.py로 생성
+timestamp_ms,level,source
+0,NORMAL,eye_open
+4200,CAUTION,perclos_high
+5000,WARNING,eyes_closed_2s
+7000,CAUTION,perclos_high
+8000,NORMAL,eye_open
